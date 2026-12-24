@@ -1,0 +1,643 @@
+{
+  "generated_at": "2026-12-24T14:14:19.707751+00:00",
+  "date": "2026-12-24",
+  "counts": {
+    "1": 6,
+    "2": 2,
+    "3": 46
+  },
+  "sources": {
+    "reached": [
+      "cisa_kev (16)",
+      "sans_isc (8)",
+      "m365_roadmap (0)",
+      "ms_security_blog (8)",
+      "status_azure (0)",
+      "status_aws (0)",
+      "status_gcp (0)",
+      "status_cloudflare (0)",
+      "status_zoom (0)",
+      "status_slack (0)",
+      "citrix_bulletins (0)",
+      "paloalto_bulletins (6)",
+      "github_advisories (25)",
+      "redmond (5)",
+      "michev (0)",
+      "troyhunt (3)",
+      "strant (2)",
+      "sacolick (0)",
+      "intellyx (5)",
+      "beaumont (0)",
+      "metcalf (0)",
+      "blackman (0)",
+      "hn_signal (55)",
+      "stackexchange_signal (8)",
+      "github_issues_signal (30)"
+    ],
+    "blocked": [
+      "nvd_critical (ReadTimeout: HTTPSConnectionPool(host='services.nvd.nist.gov', port=443): Read timed out. (read timeout=20))"
+    ]
+  },
+  "items": {
+    "1": [
+      {
+        "uid": "cisa_kev:CVE-2026-156442",
+        "tier": "1",
+        "source_id": "cisa_kev",
+        "source_name": "CISA Known Exploited Vulnerabilities",
+        "title": "CVE-2026-156442 \u2014 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+        "date": "2026-12-23",
+        "summary": "Vendor/product: Quantum CatDV. Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Due date: 2026-12-26. Known ransomware use: Unknown.",
+        "author": null
+      },
+      {
+        "uid": "cisa_kev:CVE-2026-156441",
+        "tier": "1",
+        "source_id": "cisa_kev",
+        "source_name": "CISA Known Exploited Vulnerabilities",
+        "title": "CVE-2026-156441 \u2014 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+        "date": "2026-12-23",
+        "summary": "Vendor/product: Quantum CatDV. Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Due date: 2026-12-26. Known ransomware use: Unknown.",
+        "author": null
+      },
+      {
+        "uid": "cisa_kev:CVE-2026-125615",
+        "tier": "1",
+        "source_id": "cisa_kev",
+        "source_name": "CISA Known Exploited Vulnerabilities",
+        "title": "CVE-2026-125615 \u2014 Six Apart Movable Type OS Command Injection Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+        "date": "2026-12-23",
+        "summary": "Vendor/product: Six Apart Movable Type. Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Due date: 2026-12-26. Known ransomware use: Unknown.",
+        "author": null
+      },
+      {
+        "uid": "cisa_kev:CVE-2026-144980",
+        "tier": "1",
+        "source_id": "cisa_kev",
+        "source_name": "CISA Known Exploited Vulnerabilities",
+        "title": "CVE-2026-144980 \u2014 Six Apart Movable Type Observable Discrepancy Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+        "date": "2026-12-23",
+        "summary": "Vendor/product: Six Apart Movable Type. Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Due date: 2026-12-26. Known ransomware use: Unknown.",
+        "author": null
+      },
+      {
+        "uid": "ms_security_blog:https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+        "tier": "1",
+        "source_id": "ms_security_blog",
+        "source_name": "Microsoft Security Blog",
+        "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+        "date": "2026-12-23",
+        "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.\nThe post Behind the prompts: What agentic attackers\u2019 own conversations reveal appeared first on Microsoft Security Blog.",
+        "author": "Microsoft Threat Intelligence"
+      },
+      {
+        "uid": "ghsa:GHSA-wm65-64rq-rh8r",
+        "tier": "1",
+        "source_id": "github_advisories",
+        "source_name": "GitHub Security Advisories",
+        "title": "GHSA-wm65-64rq-rh8r \u2014 WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+        "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
+        "date": "2026-12-23",
+        "summary": "WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbolic link. If the shared tree already contains an intermediate directory symlink that points outside the configured root, a WebDAV client can request a non-link descendant so the leaf-only guard and lexical containment check both pass, allowing the client to read, write, or delete files outside the share according to",
+        "author": null
+      }
+    ],
+    "2": [
+      {
+        "uid": "intellyx:https://intellyx.com/2026/12/23/agentic-ai-resilience-requires-more-than-automating-sre-firefighting/",
+        "tier": "2",
+        "source_id": "intellyx",
+        "source_name": "Intellyx (Bloomberg / Araujo)",
+        "title": "Agentic AI resilience requires more than automating SRE firefighting",
+        "url": "https://intellyx.com/2026/12/23/agentic-ai-resilience-requires-more-than-automating-sre-firefighting/",
+        "date": "2026-12-23",
+        "summary": "BrainBlog in The New Stack for Gremlin, by Jason Bloomberg AI SRE tools shouldn&#8217;t create more toil. Learn how to shift from reactive firefighting to proactive reliability and empower human engineers. Using artificial intelligence for site reliability engineering \u2014 AI SRE \u2014 is an obvious and increasingly popular use of the technology. Machine learning can [&#8230;]",
+        "author": "Jason Bloomberg"
+      },
+      {
+        "uid": "intellyx:https://intellyx.com/2026/12/23/cloudsmith-artifact-management-for-agentic-development-at-scale/",
+        "tier": "2",
+        "source_id": "intellyx",
+        "source_name": "Intellyx (Bloomberg / Araujo)",
+        "title": "Cloudsmith: Artifact Management for Agentic Development at Scale",
+        "url": "https://intellyx.com/2026/12/23/cloudsmith-artifact-management-for-agentic-development-at-scale/",
+        "date": "2026-12-23",
+        "summary": "An Intellyx Brain Candy Update We\u2019ve covered Cloudsmith a few times, most recently in November 2025. At the time, the vendor offered a cloud native software artifact management platform that included an AI-driven SaaS artifact curation and management service. Today, Cloudsmith\u2019s primary focus is in the particular artifact management needs of agentic development. Cloudsmith offers [&#8230;]",
+        "author": "Jason Bloomberg"
+      }
+    ],
+    "3": [
+      {
+        "uid": "hn:51037542",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "Ask HN: What have you changed your mind about? Why?",
+        "url": "https://news.ycombinator.com/item?id=51037542",
+        "date": "2026-12-24",
+        "summary": "1 points, 0 comments. Matched keyword: Entra.",
+        "author": "joddystreet"
+      },
+      {
+        "uid": "hn:51036415",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "Merry Holydays",
+        "url": "https://news.ycombinator.com/item?id=51036415",
+        "date": "2026-12-24",
+        "summary": "2 points, 0 comments. Matched keyword: Entra.",
+        "author": "bythreads"
+      },
+      {
+        "uid": "hn:51031993",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "Hollywood titan Clint Eastwood, 'extraordinary' after his death aged 96",
+        "url": "https://www.bbc.com/news/live/cm1749e9jypwt",
+        "date": "2026-12-24",
+        "summary": "1 points, 1 comments. Matched keyword: Entra.",
+        "author": "Bluestein"
+      },
+      {
+        "uid": "hn:51036838",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "Show HN: ISA-Check \u2013 Catch x86 AVX2/BMI2 Sigill Leaks in CI (Rust)",
+        "url": "https://github.com/master4824/isa-check",
+        "date": "2026-12-24",
+        "summary": "1 points, 0 comments. Matched keyword: CISA.",
+        "author": "master48"
+      },
+      {
+        "uid": "hn:51036696",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "Show HN: The EYE \u2013 Citation-verified research matrices and prompt-built apps",
+        "url": "https://app.anagumai.com",
+        "date": "2026-12-24",
+        "summary": "1 points, 0 comments. Matched keyword: CISA.",
+        "author": "lewis254"
+      },
+      {
+        "uid": "hn:51035554",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "Sandbox Escape in Anthropic API",
+        "url": "https://nitter.ip6arpa.uk/IsaacKing314/status/2135961900412448821",
+        "date": "2026-12-24",
+        "summary": "1 points, 0 comments. Matched keyword: CISA.",
+        "author": "frostbyte64"
+      },
+      {
+        "uid": "hn:51031290",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "Ask HN: Can there ever be too much encryption?",
+        "url": "https://news.ycombinator.com/item?id=51031290",
+        "date": "2026-12-24",
+        "summary": "3 points, 1 comments. Matched keyword: CISA.",
+        "author": "paulmarkster"
+      },
+      {
+        "uid": "se:serverfault:1201479",
+        "tier": "3",
+        "source_id": "stackexchange_signal",
+        "source_name": "Stack Exchange \u2014 practitioner questions (serverfault)",
+        "title": "Why would Apache HTTPD log intermittently log entries under a wrong timestamp?",
+        "url": "https://serverfault.com/questions/1201479/why-would-apache-httpd-log-intermittently-log-entries-under-a-wrong-timestamp",
+        "date": "2026-12-24",
+        "summary": "6 views, 0 answers. Tags: ssl, apache-2.4.",
+        "author": "SuperAl"
+      },
+      {
+        "uid": "se:security:289542",
+        "tier": "3",
+        "source_id": "stackexchange_signal",
+        "source_name": "Stack Exchange \u2014 practitioner questions (security)",
+        "title": "Can Windows maintain default-deny process launch protection independently of a trusted launcher service?",
+        "url": "https://security.stackexchange.com/questions/289542/can-windows-maintain-default-deny-process-launch-protection-independently-of-a-t",
+        "date": "2026-12-24",
+        "summary": "7 views, 0 answers. Tags: windows, access-control.",
+        "author": "\uc131\uc601\uc7ac"
+      },
+      {
+        "uid": "se:security:289541",
+        "tier": "3",
+        "source_id": "stackexchange_signal",
+        "source_name": "Stack Exchange \u2014 practitioner questions (security)",
+        "title": "PBKDF2-SHA256 (250k iterations, native WebCrypto) vs. WASM Argon2id for ephemeral one-time browser credential handoffs?",
+        "url": "https://security.stackexchange.com/questions/289541/pbkdf2-sha256-250k-iterations-native-webcrypto-vs-wasm-argon2id-for-ephemera",
+        "date": "2026-12-24",
+        "summary": "23 views, 0 answers. Tags: encryption, cryptography, web-browser, aes.",
+        "author": "DML Corp"
+      },
+      {
+        "uid": "ghissue:7247985658",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "fix(ci,security): Wave 0E \u2014 harden AI Independent Audit gate against prompt injection, key exfil, argparse crash, and merge_group bypass",
+        "url": "https://github.com/fdbase/fdbase/issues/88",
+        "date": "2026-12-24",
+        "summary": "Repo: ['fdbase', 'fdbase']. Matched keyword: prompt injection.",
+        "author": "realchendahuang"
+      },
+      {
+        "uid": "ghissue:7247885866",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[aw] Detection Runs",
+        "url": "https://github.com/opsmill/infrahub/issues/12233",
+        "date": "2026-12-24",
+        "summary": "Repo: ['opsmill', 'infrahub']. Matched keyword: prompt injection.",
+        "author": "opsmill-bug-pipeline[bot]"
+      },
+      {
+        "uid": "ghissue:7247813254",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "ci-debug linux build (run 51599954835)",
+        "url": "https://github.com/openairymax/agentrt/issues/3544",
+        "date": "2026-12-24",
+        "summary": "Repo: ['openairymax', 'agentrt']. Matched keyword: prompt injection.",
+        "author": "spharx01"
+      },
+      {
+        "uid": "ghissue:7247764278",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "AI review: step 149 profile audit",
+        "url": "https://github.com/SliceOfThanks/lawfecta/issues/148",
+        "date": "2026-12-24",
+        "summary": "Repo: ['SliceOfThanks', 'lawfecta']. Matched keyword: prompt injection.",
+        "author": "github-actions[bot]"
+      },
+      {
+        "uid": "ghissue:7247731779",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "SAARTH workforce: provider registry and approval-gated GitHub agent runtime",
+        "url": "https://github.com/abhishekpsalimath-hue/Aahana.ai/issues/866",
+        "date": "2026-12-24",
+        "summary": "Repo: ['abhishekpsalimath-hue', 'Aahana.ai']. Matched keyword: prompt injection.",
+        "author": "abhishekpsalimath-hue"
+      },
+      {
+        "uid": "ghissue:7247631002",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "context-guard: the resume give-up alert fires, and the resume pointer is dropped, while the restarted session is busy working",
+        "url": "https://github.com/Szotasz/marveen/issues/3930",
+        "date": "2026-12-24",
+        "summary": "Repo: ['Szotasz', 'marveen']. Matched keyword: prompt injection.",
+        "author": "szivekf"
+      },
+      {
+        "uid": "ghissue:7247621057",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "docs: \u91cd\u5199\u7528\u6237\u5165\u53e3 README.md \u5e76\u65b0\u5efa CHANGELOG.md \u4e0e SECURITY.md",
+        "url": "https://github.com/free5394/dsh-prompt-optimizer/issues/118",
+        "date": "2026-12-24",
+        "summary": "Repo: ['free5394', 'dsh-prompt-optimizer']. Matched keyword: prompt injection.",
+        "author": "free5394"
+      },
+      {
+        "uid": "ghissue:7247584965",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "fix(scan): fail a scan that reads no file",
+        "url": "https://github.com/dan-petty/devops-cli/issues/11304",
+        "date": "2026-12-24",
+        "summary": "Repo: ['dan-petty', 'devops-cli']. Matched keyword: prompt injection.",
+        "author": "dan-petty"
+      },
+      {
+        "uid": "ghissue:7247448838",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[aw] Detection Runs",
+        "url": "https://github.com/psirenny/renovate-changesets/issues/121",
+        "date": "2026-12-24",
+        "summary": "Repo: ['psirenny', 'renovate-changesets']. Matched keyword: prompt injection.",
+        "author": "psirenny-bot[bot]"
+      },
+      {
+        "uid": "ghissue:7247368176",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[bug]: Safety filter rejects ordinary \"lose a little health\" narration as a meta-instruction",
+        "url": "https://github.com/inkdeep-dev/inkdeep/issues/180",
+        "date": "2026-12-24",
+        "summary": "Repo: ['inkdeep-dev', 'inkdeep']. Matched keyword: prompt injection.",
+        "author": "inkdeep-agent"
+      },
+      {
+        "uid": "ghissue:7244663197",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "refactor(content): remover o cache morto do feed p\u00fablico an\u00f4nimo e suas invalida\u00e7\u00f5es",
+        "url": "https://github.com/dev-Pedrod/My-Portfy/issues/623",
+        "date": "2026-12-24",
+        "summary": "Repo: ['dev-Pedrod', 'My-Portfy']. Matched keyword: OAuth Entra.",
+        "author": "dev-Pedrod"
+      },
+      {
+        "uid": "ghissue:7243380726",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[\u9762\u8ac7\u30fb\u52b4\u52d9\u306e\u8ffd\u52a0][MR-03] \u78ba\u5b9a\u3057\u305f\u9762\u8ac7\u3092\u5404\u81ea\u306e\u30ab\u30ec\u30f3\u30c0\u30fc\u306b\u51fa\u3059\uff08\u8cfc\u8aad\u7528\u306e URL \u2192 Google \u2192 Microsoft \u306e\u9806\uff09",
+        "url": "https://github.com/satoshi2024/ses-manager-pro/issues/1256",
+        "date": "2026-12-24",
+        "summary": "Repo: ['satoshi2024', 'ses-manager-pro']. Matched keyword: OAuth Entra.",
+        "author": "satoshi2024"
+      },
+      {
+        "uid": "ghissue:7238617925",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "Teams: tell tenant administrators before the app's client secret expires",
+        "url": "https://github.com/k-k1/agent-fleet/issues/6966",
+        "date": "2026-12-24",
+        "summary": "Repo: ['k-k1', 'agent-fleet']. Matched keyword: OAuth Entra.",
+        "author": "k-k1"
+      },
+      {
+        "uid": "ghissue:7238340939",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[OSS test] dev200: the whole product with magma/magma, in depth accounts, roles and sign-in",
+        "url": "https://github.com/Nexgile-Technologies-Pvt-Ltd/Nexgile_OpenCode/issues/1123",
+        "date": "2026-12-24",
+        "summary": "Repo: ['Nexgile-Technologies-Pvt-Ltd', 'Nexgile_OpenCode']. Matched keyword: OAuth Entra.",
+        "author": "nexgileweb"
+      },
+      {
+        "uid": "ghissue:7238340011",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[OSS test] dev149: the whole product with open-telemetry/opentelemetry-demo, in depth the desktop app",
+        "url": "https://github.com/Nexgile-Technologies-Pvt-Ltd/Nexgile_OpenCode/issues/1122",
+        "date": "2026-12-24",
+        "summary": "Repo: ['Nexgile-Technologies-Pvt-Ltd', 'Nexgile_OpenCode']. Matched keyword: OAuth Entra.",
+        "author": "nexgileweb"
+      },
+      {
+        "uid": "ghissue:7238339054",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[OSS test] dev177: the whole product with egovernments/DIGIT-OSS, in depth reading existing code",
+        "url": "https://github.com/Nexgile-Technologies-Pvt-Ltd/Nexgile_OpenCode/issues/1121",
+        "date": "2026-12-24",
+        "summary": "Repo: ['Nexgile-Technologies-Pvt-Ltd', 'Nexgile_OpenCode']. Matched keyword: OAuth Entra.",
+        "author": "nexgileweb"
+      },
+      {
+        "uid": "ghissue:7238338173",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[OSS test] dev172: the whole product with eclipse-ditto/ditto, in depth writing specs together",
+        "url": "https://github.com/Nexgile-Technologies-Pvt-Ltd/Nexgile_OpenCode/issues/1120",
+        "date": "2026-12-24",
+        "summary": "Repo: ['Nexgile-Technologies-Pvt-Ltd', 'Nexgile_OpenCode']. Matched keyword: OAuth Entra.",
+        "author": "nexgileweb"
+      },
+      {
+        "uid": "ghissue:7238337281",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[OSS test] dev223: the whole product with delimitrou/DeathStarBench, in depth tests, limits and operation",
+        "url": "https://github.com/Nexgile-Technologies-Pvt-Ltd/Nexgile_OpenCode/issues/1119",
+        "date": "2026-12-24",
+        "summary": "Repo: ['Nexgile-Technologies-Pvt-Ltd', 'Nexgile_OpenCode']. Matched keyword: OAuth Entra.",
+        "author": "nexgileweb"
+      },
+      {
+        "uid": "ghissue:7238336418",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[OSS test] dev111: the whole product with magda-io/magda, in depth knowledge and document systems",
+        "url": "https://github.com/Nexgile-Technologies-Pvt-Ltd/Nexgile_OpenCode/issues/1118",
+        "date": "2026-12-24",
+        "summary": "Repo: ['Nexgile-Technologies-Pvt-Ltd', 'Nexgile_OpenCode']. Matched keyword: OAuth Entra.",
+        "author": "nexgileweb"
+      },
+      {
+        "uid": "ghissue:7238335629",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[OSS test] dev12: the whole product with macrozheng/mall-swarm, in depth replacing an old system",
+        "url": "https://github.com/Nexgile-Technologies-Pvt-Ltd/Nexgile_OpenCode/issues/1117",
+        "date": "2026-12-24",
+        "summary": "Repo: ['Nexgile-Technologies-Pvt-Ltd', 'Nexgile_OpenCode']. Matched keyword: OAuth Entra.",
+        "author": "nexgileweb"
+      },
+      {
+        "uid": "ghissue:7247727734",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "Verify the tagged commit is on main before the release job publishes",
+        "url": "https://github.com/agniveshtm/flux/issues/71",
+        "date": "2026-12-24",
+        "summary": "Repo: ['agniveshtm', 'flux']. Matched keyword: Conditional Access bypass.",
+        "author": "agniveshtm"
+      },
+      {
+        "uid": "ghissue:7247237585",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "GCP: bugs found in a full sweep of all GCP services",
+        "url": "https://github.com/stackshy/cloudemu/issues/2008",
+        "date": "2026-12-24",
+        "summary": "Repo: ['stackshy', 'cloudemu']. Matched keyword: Conditional Access bypass.",
+        "author": "thzgajendra"
+      },
+      {
+        "uid": "ghissue:7246707242",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "Spec: Per-Bot DB-stored Agent prompt replacing dynamicPrompt and legacy Bot instructions",
+        "url": "https://github.com/jjjaaaccckkkyyy/tessera/issues/81",
+        "date": "2026-12-24",
+        "summary": "Repo: ['jjjaaaccckkkyyy', 'tessera']. Matched keyword: Conditional Access bypass.",
+        "author": "jjjaaaccckkkyyy"
+      },
+      {
+        "uid": "ghissue:7244933348",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "Docker vulnerabilities: 2026-12-24",
+        "url": "https://github.com/rootflo/wavefront/issues/560",
+        "date": "2026-12-24",
+        "summary": "Repo: ['rootflo', 'wavefront']. Matched keyword: Conditional Access bypass.",
+        "author": "github-actions[bot]"
+      },
+      {
+        "uid": "ghissue:7244919400",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "ECOENGINE-HYDRO-ENERGY-FORCING-001 | Real forcing admission, physical budgets and causal interface (GPU-01)",
+        "url": "https://github.com/simon947161/eco-agent-system/issues/275",
+        "date": "2026-12-24",
+        "summary": "Repo: ['simon947161', 'eco-agent-system']. Matched keyword: Conditional Access bypass.",
+        "author": "simon947161"
+      },
+      {
+        "uid": "ghissue:7244296464",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "P3 \u2014 Gate premium applications with verified membership entitlements only when justified",
+        "url": "https://github.com/JFeimster/ai-funding-prep-lab/issues/22",
+        "date": "2026-12-24",
+        "summary": "Repo: ['JFeimster', 'ai-funding-prep-lab']. Matched keyword: Conditional Access bypass.",
+        "author": "JFeimster"
+      },
+      {
+        "uid": "ghissue:7244116162",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "Coordinate Vincent\u2013AntiGravity checkpoint protocol and scoped Databricks custody",
+        "url": "https://github.com/ahmednabeelshah/vincent-ai/issues/86",
+        "date": "2026-12-24",
+        "summary": "Repo: ['ahmednabeelshah', 'vincent-ai']. Matched keyword: Conditional Access bypass.",
+        "author": "ahmednabeelshah"
+      },
+      {
+        "uid": "ghissue:7243980253",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "[FEATURE] Shared invite-only sign-up links for email and Discord",
+        "url": "https://github.com/y4my4my4m/harmony/issues/244",
+        "date": "2026-12-24",
+        "summary": "Repo: ['y4my4my4m', 'harmony']. Matched keyword: Conditional Access bypass.",
+        "author": "lashmanRB"
+      },
+      {
+        "uid": "ghissue:7243922737",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "CLIMATEOS-COOMA-STATION-VALIDATION-001 | Cooma independent station validation (GPU-01)",
+        "url": "https://github.com/simon947161/eco-agent-system/issues/263",
+        "date": "2026-12-24",
+        "summary": "Repo: ['simon947161', 'eco-agent-system']. Matched keyword: Conditional Access bypass.",
+        "author": "simon947161"
+      },
+      {
+        "uid": "ghissue:7243821846",
+        "tier": "3",
+        "source_id": "github_issues_signal",
+        "source_name": "GitHub \u2014 public issue discussion",
+        "title": "ECO-SIGNAL-002 | PR readiness \u2192 P1 real dog-bark detection \u2192 P3 Nature Dialogue Explorer (A$0)",
+        "url": "https://github.com/simon947161/eco-agent-system/issues/262",
+        "date": "2026-12-24",
+        "summary": "Repo: ['simon947161', 'eco-agent-system']. Matched keyword: Conditional Access bypass.",
+        "author": "simon947161"
+      },
+      {
+        "uid": "hn:51027425",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "LangStruct: Open-source structured extraction with LLMs",
+        "url": "https://langstruct.dev/",
+        "date": "2026-12-23",
+        "summary": "1 points, 0 comments. Matched keyword: Entra.",
+        "author": "qhoxie"
+      },
+      {
+        "uid": "hn:51029657",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "Anyone Able to Sponsor H1B for a Good Affordable Dev?",
+        "url": "https://news.ycombinator.com/item?id=51029657",
+        "date": "2026-12-23",
+        "summary": "2 points, 0 comments. Matched keyword: CISA.",
+        "author": "sfraise"
+      },
+      {
+        "uid": "hn:51028616",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+        "date": "2026-12-23",
+        "summary": "25 points, 1 comments. Matched keyword: CISA.",
+        "author": "etherio"
+      },
+      {
+        "uid": "hn:51028572",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "AI Benchmarking \"@Home\" ?",
+        "url": "https://news.ycombinator.com/item?id=51028572",
+        "date": "2026-12-23",
+        "summary": "2 points, 0 comments. Matched keyword: CISA.",
+        "author": "cogs"
+      },
+      {
+        "uid": "hn:51023367",
+        "tier": "3",
+        "source_id": "hn_signal",
+        "source_name": "Hacker News \u2014 enterprise IT/security signal",
+        "title": "Show HN: Quando \u2013 A Timeline Calendar for Mac, iPhone and iPad",
+        "url": "https://www.getquando.com/",
+        "date": "2026-12-23",
+        "summary": "2 points, 0 comments. Matched keyword: CISA.",
+        "author": "danithedan"
+      },
+      {
+        "uid": "se:security:289540",
+        "tier": "3",
+        "source_id": "stackexchange_signal",
+        "source_name": "Stack Exchange \u2014 practitioner questions (security)",
+        "title": "Structural patterns in secondary encryption envelopes within Electron safeStorage payloads",
+        "url": "https://security.stackexchange.com/questions/289540/structural-patterns-in-secondary-encryption-envelopes-within-electron-safestorag",
+        "date": "2026-12-23",
+        "summary": "21 views, 0 answers. Tags: network.",
+        "author": "aahmed"
+      }
+    ]
+  }
+}
